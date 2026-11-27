@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    text-align: center;
+    margin-top: 150px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 20px 50px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.ejercicio1 {
+    background-color: #7030A0;
+}
+
+.ejercicio2 {
+    background-color: #70AD47;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* ===== Formulario ===== */
+.formulario {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+
+.formulario label {
+    font-weight: bold;
+    color: #333;
+}
+
+.formulario input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.formulario button {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #7030A0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    opacity: 0.85;
+}
+
+.resultado {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    text-align: left;
+}
